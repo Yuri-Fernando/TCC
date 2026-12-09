@@ -243,7 +243,7 @@ Essa evolução pretende conectar diferentes subsistemas da residência a uma ca
 
 ## 🖼️ Evidências
 
-<p align="center"><a href="Exemplo.png"><img src="Exemplo.png" width="640" alt="Exemplo da interface / montagem do sistema"></a><br><sub>Exemplo da interface / montagem do sistema</sub></p>
+<p align="center"><a href="Exemplo.png"><img src="Exemplo.png" width="640" alt="Montagem de bancada com TM4C1294, NodeMCU, relé e lâmpada"></a><br><sub>Montagem de bancada: TM4C1294, NodeMCU, relé e lâmpada controlada pela página web (Lampada Exemplo) no celular</sub></p>
 <p align="center"><a href="ThingSpeak.png"><img src="ThingSpeak.png" width="640" alt="Monitoramento enviado ao ThingSpeak"></a><br><sub>Monitoramento enviado ao ThingSpeak</sub></p>
 
 ---
