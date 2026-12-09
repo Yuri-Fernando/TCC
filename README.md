@@ -1,6 +1,8 @@
-# TCC de Engenharia Elétrica — IoT com TM4C1294
+# 🏠 TCC de Engenharia Elétrica — IoT com TM4C1294: controle remoto e monitoramento residencial via webserver embarcado e ThingSpeak
 
-### IoT · Sistemas Embarcados · Automação Residencial · ARM · C · Pesquisa e Desenvolvimento
+### C/C++ · ARM TM4C1294 · NodeMCU ESP8266 · HTML · Webserver embarcado · ThingSpeak · IoT · Sistemas Embarcados · Automação Residencial · Pesquisa e Desenvolvimento
+
+![plataforma](https://img.shields.io/badge/plataforma-TM4C1294%20(ARM)-4a5563) ![tipo](https://img.shields.io/badge/tipo-TCC%20UniEinstein-4a5563) ![licen%C3%A7a](https://img.shields.io/badge/licen%C3%A7a-n%C3%A3o%20definida-4a5563)
 
 ## Status
 
@@ -14,7 +16,7 @@ Mais do que uma implementação acadêmica isolada, o TCC estabeleceu a base par
 
 ---
 
-## Sobre o Projeto
+## Descrição / Contexto
 
 O projeto explora a aplicação de **Internet das Coisas (IoT)** em automação residencial, permitindo controlar equipamentos remotamente por meio de uma interface web e monitorar informações do sistema.
 
@@ -40,7 +42,7 @@ ThingSpeak
 
 ---
 
-# Objetivo
+## 🎯 Objetivo
 
 O objetivo inicial do projeto foi desenvolver uma plataforma IoT capaz de:
 
@@ -54,7 +56,7 @@ A partir dessa base, o projeto passou a integrar uma linha maior de **P&D voltad
 
 ---
 
-# Linha de Pesquisa e Desenvolvimento
+## 🔬 Linha de Pesquisa e Desenvolvimento
 
 O TCC representa o ponto inicial de uma linha contínua de desenvolvimento com o objetivo de evoluir de:
 
@@ -91,22 +93,7 @@ Entre as linhas de evolução estão:
 
 ---
 
-# Funcionalidades Implementadas
-
-- Controle remoto de equipamentos residenciais;
-- Interface web para interação do usuário;
-- Webserver embarcado;
-- Página HTML integrada ao sistema;
-- Processamento de comandos;
-- Comunicação em rede;
-- Comunicação serial;
-- Monitoramento através do ThingSpeak;
-- Integração entre firmware, hardware e rede;
-- Aplicação prática de conceitos de IoT.
-
----
-
-# Arquitetura
+## 🏗️ Arquitetura
 
 ```text
                     ┌────────────────────┐
@@ -142,7 +129,22 @@ Entre as linhas de evolução estão:
 
 ---
 
-# Fluxo de Funcionamento
+## ✨ Funcionalidades Implementadas
+
+- Controle remoto de equipamentos residenciais;
+- Interface web para interação do usuário;
+- Webserver embarcado;
+- Página HTML integrada ao sistema;
+- Processamento de comandos;
+- Comunicação em rede;
+- Comunicação serial;
+- Monitoramento através do ThingSpeak;
+- Integração entre firmware, hardware e rede;
+- Aplicação prática de conceitos de IoT.
+
+---
+
+## ⚙️ Funcionamento
 
 ```text
 Usuário
@@ -174,22 +176,7 @@ Paralelamente, informações do sistema podem ser transmitidas por comunicação
 
 ---
 
-# Tecnologias Utilizadas
-
-| Categoria | Tecnologias |
-|---|---|
-| Microcontrolador | **Texas Instruments TM4C1294** |
-| Arquitetura | ARM |
-| Linguagem | C |
-| Interface | HTML |
-| Servidor | Webserver embarcado |
-| Comunicação | Serial / Rede |
-| IoT | ThingSpeak |
-| Aplicação | Automação residencial |
-
----
-
-# Desenvolvimento
+## 🧪 Desenvolvimento Experimental
 
 Os códigos em **C** implementam o firmware responsável pelo funcionamento do sistema embarcado.
 
@@ -210,7 +197,7 @@ A interface HTML foi incorporada ao sistema para disponibilizar uma camada de co
 
 ---
 
-# Pesquisa em Automação Residencial
+## Pesquisa em Automação Residencial
 
 A partir deste projeto, a linha de desenvolvimento passou a buscar uma arquitetura mais ampla para **automação da residência como um sistema integrado**, em vez de tratar os dispositivos isoladamente.
 
@@ -236,7 +223,75 @@ Essa evolução pretende conectar diferentes subsistemas da residência a uma ca
 
 ---
 
-# Arquitetura de Evolução
+## 🛠️ Tecnologias
+
+| Categoria | Tecnologias |
+|---|---|
+| Microcontrolador | **Texas Instruments TM4C1294** |
+| Arquitetura | ARM |
+| Linguagem | C |
+| Interface | HTML |
+| Servidor | Webserver embarcado |
+| Comunicação | Serial / Rede |
+| IoT | ThingSpeak |
+| Aplicação | Automação residencial |
+| Firmware | Sketches `.ino` (C/C++) para TM4C, NodeMCU ESP8266 e Arduino |
+| Ponte Wi-Fi | NodeMCU ESP8266 com webserver e WebSockets |
+| Testes auxiliares | Arduino, Bluetooth / Blynk |
+
+---
+
+## 🖼️ Evidências
+
+<p align="center"><a href="Exemplo.png"><img src="Exemplo.png" width="640" alt="Exemplo da interface / montagem do sistema"></a><br><sub>Exemplo da interface / montagem do sistema</sub></p>
+<p align="center"><a href="ThingSpeak.png"><img src="ThingSpeak.png" width="640" alt="Monitoramento enviado ao ThingSpeak"></a><br><sub>Monitoramento enviado ao ThingSpeak</sub></p>
+
+---
+
+## 🚀 Aplicações — Casos de Uso
+
+#### Automação Residencial
+
+Controle automatizado de equipamentos e dispositivos.
+
+#### Monitoramento
+
+Acompanhamento remoto de informações da residência.
+
+#### IoT
+
+Integração de dispositivos conectados em uma mesma infraestrutura.
+
+#### Smart Home
+
+Criação de uma camada central de automação para diferentes sistemas da residência.
+
+#### AI Home Automation
+
+Evolução futura para utilização de IA na tomada de decisões e execução de tarefas residenciais.
+
+---
+
+## 🎓 O que este projeto demonstra
+
+- Desenvolvimento de firmware em C;
+- Programação de microcontroladores ARM;
+- Texas Instruments TM4C1294;
+- Desenvolvimento de sistemas embarcados;
+- Webserver embarcado;
+- Interfaces HTML para IoT;
+- Controle remoto de dispositivos;
+- Comunicação serial;
+- Comunicação em rede;
+- ThingSpeak;
+- Integração hardware + software;
+- IoT;
+- Automação residencial;
+- Base para evolução de sistemas inteligentes.
+
+---
+
+## 🔭 Visão de Longo Prazo — Arquitetura de Evolução
 
 ```text
                     ┌───────────────────────┐
@@ -265,156 +320,7 @@ A arquitetura futura poderá incorporar agentes de IA capazes de interpretar eve
 
 ---
 
-# Casos de Uso
-
-### Automação Residencial
-
-Controle automatizado de equipamentos e dispositivos.
-
-### Monitoramento
-
-Acompanhamento remoto de informações da residência.
-
-### IoT
-
-Integração de dispositivos conectados em uma mesma infraestrutura.
-
-### Smart Home
-
-Criação de uma camada central de automação para diferentes sistemas da residência.
-
-### AI Home Automation
-
-Evolução futura para utilização de IA na tomada de decisões e execução de tarefas residenciais.
-
----
-
-# O que este projeto demonstra
-
-- Desenvolvimento de firmware em C;
-- Programação de microcontroladores ARM;
-- Texas Instruments TM4C1294;
-- Desenvolvimento de sistemas embarcados;
-- Webserver embarcado;
-- Interfaces HTML para IoT;
-- Controle remoto de dispositivos;
-- Comunicação serial;
-- Comunicação em rede;
-- ThingSpeak;
-- Integração hardware + software;
-- IoT;
-- Automação residencial;
-- Base para evolução de sistemas inteligentes.
-
----
-
-# Como Executar
-
-## Requisitos
-
-- Microcontrolador **TM4C1294**;
-- Ambiente de desenvolvimento compatível;
-- Interface para gravação do firmware;
-- Rede configurada;
-- Componentes e equipamentos conectados;
-- Conta no ThingSpeak para reprodução do monitoramento.
-
-## Configuração
-
-Configure os parâmetros de rede e comunicação utilizados pelo sistema de acordo com o ambiente e com os componentes conectados ao microcontrolador.
-
-## Compilação
-
-Abra o projeto na IDE utilizada no desenvolvimento e compile os arquivos em C.
-
-## Gravação
-
-Grave o firmware no **TM4C1294** utilizando a interface de programação adequada.
-
-## Execução
-
-Após iniciar o sistema:
-
-1. Conecte o dispositivo à rede;
-2. Identifique o endereço utilizado pelo webserver;
-3. Acesse a interface pelo navegador;
-4. Utilize a página HTML para controlar os equipamentos;
-5. Verifique os dados enviados ao ThingSpeak.
-
----
-
-# Organização do Projeto
-
-Uma estrutura conceitual do projeto é:
-
-```text
-TCC-IoT/
-│
-├── src/
-│   ├── *.c
-│   └── *.h
-│
-├── web/
-│   └── *.html
-│
-├── README.md
-└── ...
-```
-
-A estrutura real do repositório deve ser utilizada como referência caso existam módulos adicionais.
-
----
-
-# Limitações
-
-- O projeto original depende da configuração específica do hardware;
-- A quantidade de dispositivos controlados depende da implementação embarcada;
-- O acesso remoto depende da infraestrutura de rede;
-- O projeto acadêmico original não contempla todas as camadas necessárias para uma casa inteligente completa;
-- Integrações modernas com aplicativos e IA representam evolução posterior da linha de P&D;
-- Recursos avançados de segurança e autenticação podem ser adicionados em versões futuras.
-
----
-
-# Melhorias Futuras
-
-## Plataforma Residencial
-
-- Aplicativo central;
-- Dashboard;
-- Controle de múltiplos dispositivos;
-- Perfis de usuário;
-- Histórico de eventos.
-
-## IoT
-
-- Mais sensores;
-- Mais atuadores;
-- Comunicação entre dispositivos;
-- Edge computing;
-- Automação orientada a eventos.
-
-## Inteligência Artificial
-
-- Agentes de IA;
-- Assistente residencial;
-- Controle por linguagem natural;
-- Automação contextual;
-- Predição de comportamento;
-- Tomada de decisão baseada em dados.
-
-## Integração
-
-- APIs;
-- MQTT;
-- Home Assistant;
-- Serviços cloud;
-- Novos microcontroladores;
-- Integração com diferentes ecossistemas de dispositivos.
-
----
-
-# Roadmap de Pesquisa
+## 🗺️ Roadmap de Pesquisa
 
 ```text
 TCC / TM4C1294
@@ -436,7 +342,127 @@ Casa Inteligente Integrada
 
 ---
 
-# Status Final
+## 🔮 Próximos Passos — Melhorias Futuras
+
+### Plataforma Residencial
+
+- Aplicativo central;
+- Dashboard;
+- Controle de múltiplos dispositivos;
+- Perfis de usuário;
+- Histórico de eventos.
+
+### IoT
+
+- Mais sensores;
+- Mais atuadores;
+- Comunicação entre dispositivos;
+- Edge computing;
+- Automação orientada a eventos.
+
+### Inteligência Artificial
+
+- Agentes de IA;
+- Assistente residencial;
+- Controle por linguagem natural;
+- Automação contextual;
+- Predição de comportamento;
+- Tomada de decisão baseada em dados.
+
+### Integração
+
+- APIs;
+- MQTT;
+- Home Assistant;
+- Serviços cloud;
+- Novos microcontroladores;
+- Integração com diferentes ecossistemas de dispositivos.
+
+---
+
+## ▶️ Como rodar
+
+### Requisitos
+
+- Microcontrolador **TM4C1294**;
+- Ambiente de desenvolvimento compatível;
+- Interface para gravação do firmware;
+- Rede configurada;
+- Componentes e equipamentos conectados;
+- Conta no ThingSpeak para reprodução do monitoramento.
+
+### Configuração
+
+Configure os parâmetros de rede e comunicação utilizados pelo sistema de acordo com o ambiente e com os componentes conectados ao microcontrolador.
+
+### Compilação
+
+Abra o projeto na IDE utilizada no desenvolvimento e compile os arquivos em C.
+
+### Gravação
+
+Grave o firmware no **TM4C1294** utilizando a interface de programação adequada.
+
+### Execução
+
+Após iniciar o sistema:
+
+1. Conecte o dispositivo à rede;
+2. Identifique o endereço utilizado pelo webserver;
+3. Acesse a interface pelo navegador;
+4. Utilize a página HTML para controlar os equipamentos;
+5. Verifique os dados enviados ao ThingSpeak.
+
+---
+
+## 📁 Estrutura do repositório
+
+Arquivos reais do repositório:
+
+```text
+TCC/
+├── Rele_TM4.ino           # teste de relé + push-button no ARM TM4C
+├── Controle_Rele.ino      # comunicação serial e controle do relé no TM4C
+├── PaginaHTML_Serial.ino  # NodeMCU ESP8266: Wi-Fi, página HTML, WebSockets e serial com o TM4C
+├── Push_Button.ino        # teste de circuito push-button com Arduino
+├── Bluetooth.ino          # teste de Bluetooth com Arduino (biblioteca Blynk)
+├── Exemplo.png            # imagem de exemplo
+├── ThingSpeak.png         # captura do ThingSpeak
+└── README.md
+```
+
+Uma estrutura conceitual do projeto é:
+
+```text
+TCC-IoT/
+│
+├── src/
+│   ├── *.c
+│   └── *.h
+│
+├── web/
+│   └── *.html
+│
+├── README.md
+└── ...
+```
+
+A estrutura real do repositório deve ser utilizada como referência caso existam módulos adicionais.
+
+---
+
+## ⚠️ Limitações
+
+- O projeto original depende da configuração específica do hardware;
+- A quantidade de dispositivos controlados depende da implementação embarcada;
+- O acesso remoto depende da infraestrutura de rede;
+- O projeto acadêmico original não contempla todas as camadas necessárias para uma casa inteligente completa;
+- Integrações modernas com aplicativos e IA representam evolução posterior da linha de P&D;
+- Recursos avançados de segurança e autenticação podem ser adicionados em versões futuras.
+
+---
+
+## Status
 
 🟢 **Concluído — TCC / Base de Pesquisa e Desenvolvimento**
 
@@ -458,10 +484,23 @@ A partir dessa base, a linha de pesquisa tem como objetivo evoluir para uma **pl
 
 ---
 
-# Autor
+## Contexto / Observações
+
+Trabalho acadêmico (TCC de Engenharia Elétrica, UniEinstein), preservado como base da linha de P&D em automação residencial. Os sketches são protótipos de bancada, não um produto.
+
+---
+
+## 🤖 Autor
 
 **Yuri Fernando Dubbern**
 
-Pesquisador · IoT · Sistemas Embarcados · Automação Residencial · IA · Intelligent Automation
+Engenharia Elétrica · Ciência da Computação · Inteligência Artificial ·
+Sistemas Embarcados · Projeto de Hardware · Pesquisa e Desenvolvimento
 
 [LinkedIn](https://www.linkedin.com/in/yuridubbern) · [GitHub](https://github.com/Yuri-Fernando) · [Lattes](http://lattes.cnpq.br/7151392692642166) · [Linktree](https://linktr.ee/yuri.f.dubbern)
+
+---
+
+## Licença
+
+Sem licença definida no repositório; todos os direitos reservados ao autor.
