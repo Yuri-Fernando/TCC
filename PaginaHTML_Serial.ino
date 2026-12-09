@@ -3,8 +3,8 @@
 #include <WebSocketsServer.h>
 #include <ESP8266WebServer.h>
 
-const char* ssid = "SEU_SSID";
-const char* password = "SUA_SENHA_WIFI";
+const char* ssid = "SEU_SSID";         // preencha localmente; não versione credenciais
+const char* password = "SUA_SENHA_WIFI"; // preencha localmente; não versione credenciais
 int RELAY1 = 13;
 int websokMillis=50;
 

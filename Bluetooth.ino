@@ -9,7 +9,7 @@ SoftwareSerial SerialBT(4, 5); // RX, TX
 #include <BlynkSimpleSerialBLE.h>
 
 //Token de autorizacao
-char auth[] = "SEU_TOKEN_BLYNK";
+char auth[] = "SEU_TOKEN_BLYNK"; // defina o token do seu projeto Blynk; nunca versione o valor real
 void setup()
 {
 
