@@ -24,20 +24,11 @@ O **TM4C1294** atua como núcleo do sistema, executando o firmware em C respons�
 
 A comunicação serial também foi utilizada para disponibilizar dados de monitoramento no **ThingSpeak**.
 
-```text
-Usuário
-   ↓
-Interface Web
-   ↓
-Webserver Embarcado
-   ↓
-TM4C1294
-   ↓
-Controle dos Equipamentos
-   ↓
-Comunicação Serial
-   ↓
-ThingSpeak
+```mermaid
+flowchart TB
+    u["Usuário"] --> ui["Interface Web"] --> ws["Webserver embarcado"] --> tm["TM4C1294"]
+    tm --> ce["Controle dos equipamentos"]
+    tm --> cs["Comunicação serial"] --> ts["ThingSpeak"]
 ```
 
 ---
@@ -60,20 +51,11 @@ A partir dessa base, o projeto passou a integrar uma linha maior de **P&D voltad
 
 O TCC representa o ponto inicial de uma linha contínua de desenvolvimento com o objetivo de evoluir de:
 
-```text
-Controle de dispositivos
-        ↓
-Automação residencial
-        ↓
-Aplicativo central
-        ↓
-Integração de dispositivos IoT
-        ↓
-Automação de processos
-        ↓
-Agentes de IA
-        ↓
-Casa inteligente integrada
+```mermaid
+flowchart TB
+    p1["Controle de dispositivos"] --> p2["Automação residencial"] --> p3["Aplicativo central"]
+    p3 --> p4["Integração de dispositivos IoT"] --> p5["Automação de processos"]
+    p5 --> p6["Agentes de IA"] --> p7["Casa inteligente integrada"]
 ```
 
 A visão de longo prazo é desenvolver uma infraestrutura capaz de integrar diferentes dispositivos e sistemas da residência em uma plataforma unificada.
@@ -95,36 +77,13 @@ Entre as linhas de evolução estão:
 
 ## 🏗️ Arquitetura
 
-```text
-                    ┌────────────────────┐
-                    │       Usuário      │
-                    │   Browser / Web UI │
-                    └──────────┬─────────┘
-                               │
-                               ▼
-                    ┌────────────────────┐
-                    │     Webserver      │
-                    │     Embarcado      │
-                    └──────────┬─────────┘
-                               │
-                               ▼
-                    ┌────────────────────┐
-                    │     TM4C1294       │
-                    │   ARM / C Firmware │
-                    └──────────┬─────────┘
-                               │
-                    ┌──────────┴──────────┐
-                    ▼                     ▼
-          ┌──────────────────┐   ┌──────────────────┐
-          │ Equipamentos     │   │ Comunicação     │
-          │ Residenciais     │   │ Serial          │
-          └──────────────────┘   └────────┬─────────┘
-                                          │
-                                          ▼
-                                 ┌──────────────────┐
-                                 │    ThingSpeak    │
-                                 │   Monitoramento  │
-                                 └──────────────────┘
+```mermaid
+flowchart TB
+    u["Usuário<br/>Browser / Web UI"] --> ws["Webserver embarcado"]
+    ws --> tm["TM4C1294<br/>ARM / firmware em C"]
+    tm --> eq["Equipamentos residenciais"]
+    tm --> cs["Comunicação serial"]
+    cs --> ts["ThingSpeak<br/>Monitoramento"]
 ```
 
 ---
@@ -146,26 +105,15 @@ Entre as linhas de evolução estão:
 
 ## ⚙️ Funcionamento
 
-```text
-Usuário
-   ↓
-Interface HTML
-   ↓
-Webserver
-   ↓
-TM4C1294
-   ↓
-Processamento do comando
-   ↓
-Controle do equipamento
-
-TM4C1294
-   ↓
-Comunicação Serial
-   ↓
-ThingSpeak
-   ↓
-Monitoramento
+```mermaid
+flowchart LR
+    subgraph cmd["Comando"]
+        u["Usuário"] --> h["Interface HTML"] --> w["Webserver"] --> t1["TM4C1294"]
+        t1 --> pc["Processamento do comando"] --> ce["Controle do equipamento"]
+    end
+    subgraph mon["Monitoramento"]
+        t2["TM4C1294"] --> cs["Comunicação serial"] --> ts["ThingSpeak"] --> m["Monitoramento"]
+    end
 ```
 
 O usuário acessa a interface web disponibilizada pelo sistema e envia comandos para os equipamentos.
@@ -243,8 +191,8 @@ Essa evolução pretende conectar diferentes subsistemas da residência a uma ca
 
 ## 🖼️ Evidências
 
-<p align="center"><a href="Exemplo.png"><img src="Exemplo.png" width="640" alt="Montagem de bancada com TM4C1294, NodeMCU, relé e lâmpada"></a><br><sub>Montagem de bancada: TM4C1294, NodeMCU, relé e lâmpada controlada pela página web (Lampada Exemplo) no celular</sub></p>
-<p align="center"><a href="ThingSpeak.png"><img src="ThingSpeak.png" width="640" alt="Monitoramento enviado ao ThingSpeak"></a><br><sub>Monitoramento enviado ao ThingSpeak</sub></p>
+<p align="center"><a href="Exemplo.png"><img src="Exemplo.png" width="100%" alt="Montagem de bancada com TM4C1294, NodeMCU, relé e lâmpada"></a><br><sub>Montagem de bancada: TM4C1294, NodeMCU, relé e lâmpada controlada pela página web (Lampada Exemplo) no celular</sub></p>
+<p align="center"><a href="ThingSpeak.png"><img src="ThingSpeak.png" width="100%" alt="Monitoramento enviado ao ThingSpeak"></a><br><sub>Monitoramento enviado ao ThingSpeak</sub></p>
 
 ---
 
@@ -293,27 +241,15 @@ Evolução futura para utilização de IA na tomada de decisões e execução de
 
 ## 🔭 Visão de Longo Prazo — Arquitetura de Evolução
 
-```text
-                    ┌───────────────────────┐
-                    │       Aplicativo      │
-                    │    Controle Central   │
-                    └───────────┬───────────┘
-                                │
-                                ▼
-                       ┌─────────────────┐
-                       │ AI / Automation │
-                       │ Decision Layer  │
-                       └────────┬────────┘
-                                │
-                ┌───────────────┼───────────────┐
-                ▼               ▼               ▼
-          ┌──────────┐    ┌──────────┐    ┌──────────┐
-          │ Sensores │    │ Atuadores│    │  IoT     │
-          └──────────┘    └──────────┘    └──────────┘
-                │               │               │
-                └───────────────┼───────────────┘
-                                ▼
-                         Residência
+```mermaid
+flowchart TB
+    app["Aplicativo<br/>Controle central"] --> ai["AI / Automation<br/>Decision Layer"]
+    ai --> sen["Sensores"]
+    ai --> atu["Atuadores"]
+    ai --> iot["IoT"]
+    sen --> res["Residência"]
+    atu --> res
+    iot --> res
 ```
 
 A arquitetura futura poderá incorporar agentes de IA capazes de interpretar eventos, utilizar ferramentas e executar automações de forma contextual.
@@ -322,22 +258,11 @@ A arquitetura futura poderá incorporar agentes de IA capazes de interpretar eve
 
 ## 🗺️ Roadmap de Pesquisa
 
-```text
-TCC / TM4C1294
-       ↓
-Automação Residencial
-       ↓
-Múltiplos Dispositivos
-       ↓
-Aplicativo Central
-       ↓
-Integração IoT
-       ↓
-Automação por Eventos
-       ↓
-Agentes de IA
-       ↓
-Casa Inteligente Integrada
+```mermaid
+flowchart TB
+    r1["TCC / TM4C1294"] --> r2["Automação residencial"] --> r3["Múltiplos dispositivos"]
+    r3 --> r4["Aplicativo central"] --> r5["Integração IoT"] --> r6["Automação por eventos"]
+    r6 --> r7["Agentes de IA"] --> r8["Casa inteligente integrada"]
 ```
 
 ---
@@ -423,7 +348,7 @@ Arquivos reais do repositório:
 TCC/
 ├── Rele_TM4.ino           # teste de relé + push-button no ARM TM4C
 ├── Controle_Rele.ino      # comunicação serial e controle do relé no TM4C
-├── PaginaHTML_Serial.ino  # NodeMCU ESP8266: Wi-Fi, página HTML, WebSockets e serial com o TM4C
+├── PaginaHTML_Serial.ino  # ESP8266: Wi-Fi, HTML, WebSockets e serial com o TM4C
 ├── Push_Button.ino        # teste de circuito push-button com Arduino
 ├── Bluetooth.ino          # teste de Bluetooth com Arduino (biblioteca Blynk)
 ├── Exemplo.png            # imagem de exemplo
